@@ -1,0 +1,1 @@
+Welcome to my portfolio! A little bit about me, I am currently a senior majoring in computer engineering at Iowa State University. I have a background in high performance computing, mainly parallel computing and a little bit of quantum computing. 
