@@ -1,15 +1,15 @@
-**Objective**
- 
+### **Objective**
+###  
 To pursue my computer engineering experience to further my knowledge in high performance computing and 
 finding new ways to develop my research in integrating parallel and quantum computing. 
 
-**Education**
+### **Education**
  
 _Computer Engineering,    Iowa State University, Ames, IA_
                                              
 Bachelor of Computer Engineering 
 
-**Professional & Research Experience**
+### **Professional & Research Experience**
 
 _High Performance Computing  Iowa State University, Ames, IA (April 2022-Present)_
 
@@ -46,7 +46,7 @@ NVIDIA GPU and Qiskit
 • Measured the probability of each given state measured and using graphs to measure entanglement entropy 
 due to handling obstacles with the density matrix 
 
-**Project Experience**
+### **Project Experience**
 
 _MIPS VHDL Processor Iowa State University,  Ames, IA_     
                                             
